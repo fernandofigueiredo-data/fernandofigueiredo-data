@@ -15,6 +15,8 @@
 
 </div>
 
+> **In English:** data analyst focused on business intelligence. SQL, Power BI, Excel and Python projects built on real Brazilian public data (elections, central bank, securities filings, box office, product master data), each with a business question, numbers cross-checked across tools and an English summary at the top of the README.
+
 ---
 
 ## `$ python -i bio.py`
@@ -50,8 +52,7 @@ fernando = Perfil(
         "Analista de Dados",
         "Data Analytics",
         "Business Intelligence Analyst",
-        "Product Analyst",
-        "Marketing Analytics",
+        "Data Quality e Master Data",
     ),
 )
 
@@ -130,9 +131,7 @@ FOCO
 
   → Business Intelligence Analyst
 
-  → Product Analyst
-
-  → Marketing Analytics
+  → Data Quality e Master Data
 
 
 LEITURA DOS DADOS
@@ -189,6 +188,16 @@ O cinema brasileiro voltou ao nível de antes da pandemia? Análise de 60 milhõ
 |---|---|
 | Voltou ao nível de 2019? | Não. Em 2025, 65% do público de 2019 (115 milhões de espectadores contra 178 milhões); de janeiro a setembro de 2026, 77% |
 | É falta de cinema? | Não: 3.595 salas contra 3.601 e 4,39 milhões de sessões contra 4,40 milhões. O que caiu foi o público por sessão, de 40 para 26 pessoas |
+
+**[Nestlé Brazil · Master Data Audit](https://github.com/fernandofigueiredo-data/nestle-brazil-master-data-audit)** · [ver o painel](https://app.powerbi.com/view?r=eyJrIjoiMWVkYWI3ODItN2M4Mi00ZWM5LThlMzMtY2NiODFiZDAyYmJjIiwidCI6IjI2MGZmOWM5LTM4OGYtNDdiYi04NjlhLTc3YTk1N2JmNzA4MiJ9)
+
+Auditoria de qualidade do cadastro público dos 1.160 produtos Nestlé no Open Food Facts (Brasil), com o método de um time de Master Data: limpeza em pandas, 12 regras de validação em PostgreSQL, índice de qualidade (DQI), benchmark contra 19 concorrentes e fila de correção. Projeto independente, sem vínculo com a Nestlé.
+
+| Ferramenta | O que a auditoria mostrou |
+|---|---|
+| SQL | Só 26,2% dos produtos Nestlé passam em todas as regras críticas, contra 19,0% no resto do Brasil; 9º lugar entre 20 empresas |
+| Python | A limpeza das marcas (9.163 grafias viraram 7.277) chega aos mesmos 1.160 produtos que o SQL, produto por produto |
+| Power BI e Excel | Painel de 5 páginas com 17 medidas DAX e uma planilha com a fila de 1.115 produtos, priorizada por gravidade × popularidade |
 
 **[Power BI Layout Agent](https://github.com/fernandofigueiredo-data/powerbi-layout-agent-automation)**
 
