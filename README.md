@@ -227,9 +227,8 @@ Guia de referência em português que segue a ordem real de um projeto: importar
 
 | Área | Formação | Instituição |
 |---|---|---|
-| Python | Curso completo de Python | Curso em Vídeo — Gustavo Guanabara |
 | SQL | CS50's Databases with SQL | Harvard University |
-| Power BI | Power BI para Análise de Dados | Preditiva Analytics |
+| Power BI | Microsoft Power BI Para Business Intelligence e Data Science | Data Science Academy |
 | Análise de Dados | Formação Analista de Dados | Asimov Academy |
 | Machine Learning | Machine Learning Specialization | DeepLearning.AI · Stanford University |
 
